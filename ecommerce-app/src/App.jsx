@@ -2,11 +2,16 @@ import './navbar.css'
 import Navbar from "./Navbar";
 import Blog from './blog';
 import './blog.css'
+import Body from './body';
+import './body.css'
+// import picture from './assets/editors-pick.png'
 function App() {
   return (
     <div className="App">
       <Navbar />
       <Blog />
+      <Body />
+      
     </div>
   );
 }

@@ -9,21 +9,22 @@
     /* align-items: flex-end; */
     /* height:px; */
     /* margin-bottom: 500px; */
-    border: 1px solid red;
+    /* border: 1px solid red; */
     /* padding: px; */
     /* margin-left: 80px; */
-    /* width: px; */
-    height: 58px;
+    width: 100vw;
+    height: 10vh;
     
  }
  .links{
     /* display: flex;
-    justify-content: center; */
+    justify-content: space-evenly; */
     padding: 3px;
     margin-top: 25px;
     /* padding-left: 10px; */
     margin-left: 30px;
     color: rgb(76, 74, 74);
+
  }
  .name{
     padding-left: 10px;
