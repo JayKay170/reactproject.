@@ -1,0 +1,13 @@
+.blog{
+    margin-bottom: 400px;
+    border: 1px solid red;
+    width: 800px;
+    height: 500px;
+    background-color: #00b4d9;
+    color: white;
+    padding-top: 80px;
+    padding-left: 30px;
+}
+.text2{
+    font-size: 2rem;
+}

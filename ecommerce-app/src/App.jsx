@@ -1,9 +1,12 @@
 import './navbar.css'
 import Navbar from "./Navbar";
+import Blog from './blog';
+import './blog.css'
 function App() {
   return (
     <div className="App">
       <Navbar />
+      <Blog />
     </div>
   );
 }

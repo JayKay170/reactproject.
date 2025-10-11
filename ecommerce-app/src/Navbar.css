@@ -1,11 +1,30 @@
- *{
-    padding: 8px;
+ /* *{
+    padding: px;
     margin: 0px;
-}
+} */
  .Nav{
     display: flex;
     flex-direction: row;
+    /* justify-content: center; */
+    /* align-items: flex-end; */
+    /* height:px; */
+    /* margin-bottom: 500px; */
+    border: 1px solid red;
+    /* padding: px; */
+    /* margin-left: 80px; */
+    /* width: px; */
+    height: 58px;
     
-    /* align-items: ; 
-     align-content: ; */
+ }
+ .links{
+    /* display: flex;
+    justify-content: center; */
+    padding: 3px;
+    margin-top: 25px;
+    /* padding-left: 10px; */
+    margin-left: 30px;
+    color: rgb(76, 74, 74);
+ }
+ .name{
+    padding-left: 10px;
  }
