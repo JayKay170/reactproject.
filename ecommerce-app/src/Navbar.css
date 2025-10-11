@@ -1,0 +1,11 @@
+ *{
+    padding: 8px;
+    margin: 0px;
+}
+ .Nav{
+    display: flex;
+    flex-direction: row;
+    
+    /* align-items: ; 
+     align-content: ; */
+ }
