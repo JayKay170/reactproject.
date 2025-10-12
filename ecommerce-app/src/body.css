@@ -1,23 +1,58 @@
 .text3{
-    /* display: flex;
-    align-items: flex-end; */
+    display: flex;
+    justify-content: center; 
+    /* align-items: center;  */
     height: 30px;
 
     margin-top: -380px;
-    margin-left: 40VW;
+    /* margin-left: 40VW; */
 }
 .text4{
-    margin-left: 30vw;
+    /* margin-left: 30vw; */
+    display: flex;
+    justify-content: center; 
+    /* align-items: center;  */
     margin-top: -20px;
     font-size: 1.5rex;
 }
 .imag{
-    margin-left: 10vw;
+
+    display: block;
+    margin: 0 auto;
 }
  .text6{
-    margin-left: 35vw;
+    /* margin-left: 35vw; */
     margin-top: -15px;
+    display: flex;
+    justify-content: center; 
+    /* align-items: center;  */
 }
 .text5 {
-    margin-left: 40vw;
+    /* margin-left: 40vw; */
+    display: flex;
+    justify-content: center;
+    /* align-items: center;  */
+}
+.imagg{
+    display: flex;
+  justify-content: space-evenly; 
+  align-items: center;           
+  flex-wrap: wrap;
+  gap: 20px;                     
+}
+.descr2, .descr1 {
+    display: flex;
+    justify-content: center;
+}
+
+.price{
+    display: flex;
+    justify-content: center;
+}
+.pri2{
+    margin-left: 4px;
+    color: rgba(35, 133, 109, 1);
+}
+.pri1{
+    color: rgba(189, 189, 189, 1);
 }
