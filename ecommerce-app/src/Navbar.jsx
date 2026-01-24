@@ -1,16 +1,17 @@
 const Navbar = () => {
     return ( 
         <nav className="Nav">
-            <>
-                <><h2 className="name">Bandage</h2></>
-                <><a href="" className="links">Home </a></>
-                <><a href="" className="links">Shop</a></>
-                <><a href="" className="links">About</a></>
-                <><a href="" className="links">Blog</a></>
-                <><a href="" className="links">Contact</a></>
-                <><a href="" className="links">Pages</a></>
-                <><a href="" className="links">Login/Register</a></>
-            </>
+            <header className="sticky top-0 flex bg-white">
+                <><h2 className="text-black pl-8 pt-6" >Bandage</h2></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700" >Home </a></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700">Shop</a></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700">About</a></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700">Blog</a></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700">Contact</a></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700">Pages</a></>
+                <><a href="" className="flex justify-center items-center px-[4vw] mt-6 pb-5 text-blue-700">Login/Register</a></>
+                <>login/register</>
+            </header>
         </nav>
      );
 }
