@@ -1,6 +1,6 @@
 const Blog = () => {
     return ( 
-        <div className="mb-[400px] w-[100vw] h-[500px] bg-[#00b4d9] px-[3px] pl-[80px] pt-[150px]">
+        <div className="mb-[400px] w-[114vw] h-[500px] bg-[#00b4d9] px-[3px] pl-[80px] pt-[150px]">
             <p className="text-[2rem]">Summer 2020</p>
             <h1 className="text-[2rem]">NEW COLLECTION</h1>
             <p className=""> We know how large objects will act,<br />but things on a small scale.</p>

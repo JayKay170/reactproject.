@@ -15,7 +15,7 @@
     margin-top: -10px;
     font-size: 1.5rex;
 }
-.imag{
+.ima{
 
     display: block;
     margin: 0 auto;
@@ -41,19 +41,25 @@
   flex-wrap: wrap;
   gap: 20px;                     
 }
-.descr2, .descr1 {
+.descr2, .descr1, .price {
     display: flex;
     justify-content: center;
 }
 
-.price{
+/* .price{
     display: flex;
     justify-content: center;
-}
+} */
 .pri2{
     margin-left: 4px;
     color: rgba(35, 133, 109, 1);
 }
 .pri1{
     color: rgba(189, 189, 189, 1);
+}
+
+.pic{
+    display: block
+    
+
 }
